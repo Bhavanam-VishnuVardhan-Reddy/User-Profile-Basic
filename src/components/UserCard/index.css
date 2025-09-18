@@ -1,0 +1,47 @@
+.user-card {
+  background: #fff;
+  border-radius: 0px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-bottom: 5px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px;
+  transition: box-shadow 0.2s;
+}
+
+.user-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.16);
+}
+
+.user-avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 0px;
+  background: #f0f0f0;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.user-details {
+  flex: 1;
+}
+
+.user-details h2 {
+  margin: 0 0 8px 0;
+  font-size: 2rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.user-details p {
+  margin: 2px 0;
+  color: #555;
+  font-size: 0.98rem;
+}
+
+.user-details span {
+  font-weight: 600;
+  color: #222;
+}
